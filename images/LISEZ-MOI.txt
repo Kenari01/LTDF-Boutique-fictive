@@ -1,0 +1,2 @@
+Range ici toutes les images de ton site.
+Rappel : des noms en minuscules, sans espace, sans accent. Exemple : devanture.jpg
