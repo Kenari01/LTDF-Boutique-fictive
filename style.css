@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(images/back.png);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background-color: #FAF3E3;
+    padding: 30px 20px;
+    border: 4px solid #0d377c;
+    border-radius: 15px;
+}
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+    width: 100%;
+}
+h1 {
+    text-align: center;
+    color:#0d377c;
+    background-color: transparent;
+    margin-top: 0;
+    
+    
+}
+.slogan {
+    text-align: center;
+    background-color: #0d377c;
+    color: aliceblue;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 12px 20px;
+  background-color: transparent;
+}
+
+.menu {
+  text-align: center;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 0;
+  justify-content: center;
+}
+
+.menu a {
+  text-decoration: none;
+  background-color: #0d377c;
+  color: aliceblue;
+  display: block;
+  padding: 10px 10px;
+  border-radius: 15px;
+  border: 3px solid #0d377c;
+  transition: all 0.3s;
+}
+
+.menu a:hover {
+  background-color: aliceblue;
+  color: #0d377c;
+}
+
+.presentation {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.presentation img {
+  max-width: 100%;
+  border-radius: 15%;
+  border: 4px solid #0d377c;
+}
+
+
+h2 {
+    text-align: center;
+    background-color: aliceblue;
+    padding: 10px;
+    border: 4px solid #0d377c;
+    border-radius: 15px;
+    color:#0d377c;
+    
+}
+.rayon {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.carte img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  
+}
+
+
+.carte {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+  border: 4px solid #0d377c;
+  padding: 10px;
+  border-radius: 15px;
+  color: #0d377c;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+article.carte:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.promo {
+    border : 4px solid #d62828;
+}
+
+.pastille {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  padding: 4px 14px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  background-color: #d62828;
+  border-radius: 20px;
+}
+
+@keyframes pulsation {
+  from { transform: scale(1); }
+  to   { transform: scale(1.15); }
+}
+
+.pastille {
+  animation: pulsation 0.6s infinite alternate;
+}
+
+.promo:hover .pastille {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pastille {
+    animation: none;
+  }
+}
+
+.prix {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.n-prix {
+  display: inline-block; 
+  color: #d62828;        
+  font-weight: bold;     
+  margin-right: 8px;     
+}
+
+.v-prix {
+  display: inline-block;   
+  color: #6c757d;                 
+  text-decoration: line-through;  
+}
+
+ul {
+  list-style: none;
+  text-align: center;
+    
+}
+
+.champ {
+  margin: 14px 0 0 0;
+}
+
+.champ label {
+  display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #F8F3E9;
+  border: 2px solid #0d377c;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  background-color: white;
+  outline: 4px solid #F4B942;
+  outline-offset: 2px;
+}
+
+.bouton {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #0d377c;
+  color: aliceblue;
+  border: none;
+  border-radius: 15px;
+  font: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bouton:hover {
+  background-color: #F4B942;
+  color: #0d377c;
+}
+
+footer {
+  background-color: #FAF3E3;
+  padding: 30px 20px;
+  border: 4px solid #0d377c;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.footer {
+  background-color: transparent;
+  border: none;
+  font-size: 2em;
+}
+
+a:focus {
+  outline: 3px solid gold;
+  outline-offset: 3px;
+}
+
+iframe {
+  max-width: 100%;
+}
+
