@@ -8,12 +8,13 @@ Bienvenue sur le dépôt de **La Table du Fond (LTDF)**, un site vitrine réalis
 
 ## 🎯 Objectifs du projet
 
-Ce projet a été conçu sur neuf jours pour mettre en pratique les fondamentaux du développement web front-end sans utiliser de JavaScript ni de framework :
-* Structurer un site multi-pages avec du **HTML sémantique** (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`).
-* Créer une identité visuelle cohérente (palette de couleurs bleu marine `#0d377c` et crème `#FAF3E3`).
-* Maîtriser la mise en page moderne avec **CSS Grid** et **Flexbox**.
-* Concevoir un formulaire de contact fonctionnel visuellement et accessible.
-* Ajouter du dynamisme grâce aux transitions et animations CSS (`@keyframes`).
+Ce projet a été conçu pour mettre en pratique les fondamentaux du développement web front-end sans utiliser de JavaScript ni de framework :
+- Structurer un site multi-pages avec du **HTML sémantique** (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`).
+- Créer une identité visuelle cohérente (palette de couleurs bleu marine `#0d377c` et crème `#FAF3E3`).
+- Maîtriser la mise en page moderne avec **CSS Grid** et **Flexbox**.
+- Concevoir un site **100 % responsive** adapté aux ordinateurs, tablettes et smartphones.
+- Réaliser un formulaire de contact accessible et ergonomique sur mobile.
+- Ajouter du dynamisme grâce aux transitions et animations CSS (`@keyframes`) tout en respectant les préférences d'accessibilité.
 
 ---
 
@@ -26,7 +27,7 @@ LTDF/
 ├── index.html          # Page d'accueil (présentation, aperçu des nouveautés, horaires)
 ├── produits.html       # Catalogue complet des vêtements et accessoires
 ├── contact.html        # Formulaire de contact et informations pratiques
-├── style.css           # Feuille de style unique gérant le design et le responsive
+├── style.css           # Feuille de style unique gérant le design, le responsive et les animations
 ├── FICHE-PROJET.md     # Cahier des charges et préparation initiale du projet
 └── images/             # Dossier contenant les visuels de la boutique et des articles
 ```
@@ -35,11 +36,18 @@ LTDF/
 
 ## ✨ Fonctionnalités et points techniques
 
-* **Navigation fluide :** Menu sticky (`position: sticky`) permettant de naviguer entre les différentes pages et de pointer directement vers la section des horaires (`index.html#horaire`).
-* **Catalogue produits (`produits.html`) :** Affichage en grille adaptative (`grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))`) de 9 articles (T-shirt, chemise, pulls, casquette, écharpe, jogging, jean, doudoune).
-* **Mise en avant des promotions :** Carte spéciale avec bordure rouge, prix barré et pastille animée (`@keyframes pulsation`) respectant les préférences d'accessibilité (`prefers-reduced-motion`).
-* **Formulaire de contact (`contact.html`) :** Champs typés (`text`, `email`, `select`, `textarea`) avec gestion des états `:focus` pour l'accessibilité clavier.
-* **Intégration locale :** Lien direct vers Google Maps pour localiser la boutique à Orléans.
+- **Design Responsive (`@media (max-width: 699px)`) :**
+  - **Typographie fluide :** Titre principal adaptatif grâce à `clamp(2rem, 6vw, 3rem)`.
+  - **Navigation adaptative :** Menu sticky sur grand écran qui passe en colonne (`position: static`) sur téléphone pour libérer l'espace de lecture.
+  - **Mise en page intelligente :** Passage de la présentation sur une colonne et affichage des articles en grille de 2 colonnes compactes sur mobile.
+  - **Images maîtrisées :** Règles fluides (`max-width: 100%; height: auto;`) évitant tout débordement horizontal.
+- **Catalogue produits (`produits.html`) :** Affichage en grille adaptative (`grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))`) de 9 articles (T-shirt, chemise, pulls, casquette, écharpe, jogging, jean, doudoune).
+- **Mise en avant des promotions :** Carte spéciale avec bordure rouge, prix barré et pastille animée (`@keyframes pulsation`).
+- **Accessibilité renforcée :**
+  - Prise en charge de `@media (prefers-reduced-motion: reduce)` pour couper les animations et transitions chez les utilisateurs sensibles aux mouvements.
+  - Gestion visible de la navigation au clavier (`:focus` avec contour doré).
+- **Formulaire de contact optimisé (`contact.html`) :** Champs typés (`text`, `email`, `select`, `textarea`) avec attributs `autocomplete` (`name`, `email`) et largeur maîtrisée (`max-width: 520px`).
+- **Intégration locale :** Lien direct vers Google Maps pour localiser la boutique au 24 Rue Jeanne d'Arc à Orléans.
 
 ---
 
@@ -54,8 +62,8 @@ LTDF/
 
 ## 🛠️ Technologies utilisées
 
-* **HTML**
-* **CSS** (Flexbox, CSS Grid, Animations, Variables/Couleurs personnalisées)
+- **HTML** (Balises sémantiques, formulaires accessibles)
+- **CSS** (Flexbox, CSS Grid, Media Queries, `clamp()`, Animations `@keyframes`)
 
 ---
 
