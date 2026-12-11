@@ -334,17 +334,6 @@ footer {
 
 /* telephone */
 
-@media (max-width: 450px) {
-  .rayon {
-    grid-template-columns: 1fr;
-  }
-
-  .pastille {
-    right: 8px;
-    top: 8px;
-  }
-}
-
 @media (max-width: 699px) {
   .presentation {
     grid-template-columns: 1fr;
@@ -359,11 +348,18 @@ footer {
     position: static;
   }
 
+  .rayon {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
   .carte img {
     width: 110px;
     height: 110px;
   }
+
 }
+
 
 @media (prefers-reduced-motion: reduce) {
   .pastille {
