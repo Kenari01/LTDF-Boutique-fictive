@@ -118,8 +118,8 @@ nav {
   border: 3px solid #0d377c;
   transition: all 0.3s;
 }
-
-.menu a:hover {
+.menu a:hover,
+.menu a[aria-current="page"] {
   background-color: aliceblue;
   color: #0d377c;
 }
@@ -141,6 +141,15 @@ nav {
 }
 
 /* Les produits */
+
+.lien-carte:focus {
+  outline: 0;
+}
+
+article.carte:focus-within {
+  outline: 3px solid gold;
+  outline-offset: 4px;
+}
 
 .rayon {
   display: grid;
