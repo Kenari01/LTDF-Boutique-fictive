@@ -29,7 +29,7 @@ LTDF/
 ├── contact.html        # Formulaire de contact et informations pratiques
 ├── style.css           # Feuille de style unique gérant le design, le responsive et les animations
 ├── FICHE-PROJET.md     # Cahier des charges et préparation initiale du projet
-└── images/             # Dossier contenant les visuels de la boutique et des articles
+└── images/             # Dossier contenant les visuels de la boutique et des articles (générés par IA)
 ```
 
 ---
@@ -67,4 +67,4 @@ LTDF/
 
 ---
 
-*Projet étudiant — Boutique fictive créée à des fins pédagogiques.*
+*Projet étudiant — Boutique fictive créée à des fins pédagogiques. L'ensemble des visuels et photographies du site ont été générés par intelligence artificielle (IA).*
