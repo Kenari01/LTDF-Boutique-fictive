@@ -310,6 +310,7 @@ footer {
 a:focus {
   outline: 3px solid gold;
   outline-offset: 3px;
+  border-radius: 15px;
 }
 
 iframe {
