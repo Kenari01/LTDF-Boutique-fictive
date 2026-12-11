@@ -67,4 +67,7 @@ LTDF/
 
 ---
 
-*Projet étudiant — Boutique fictive créée à des fins pédagogiques. L'ensemble des visuels et photographies du site ont été générés par intelligence artificielle (IA).*
+*Projet étudiant — Boutique fictive créée à des fins pédagogiques. L'ensemble des visuels et photographies du site ont été générés par intelligence artificielle (IA).*     
+
+
+
